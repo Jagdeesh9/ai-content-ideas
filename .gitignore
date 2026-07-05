@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+*.db
+.env
+.env.local
+public/images/
+debug_ai_response*.txt
+__pycache__/
+*.pyc
+.venv/

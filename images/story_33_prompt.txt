@@ -1,0 +1,67 @@
+=== COMPLETE SPORTS STORY BRIEF FOR IMAGE GENERATION ===
+
+SPORT: F1
+
+MATCH CONTEXT / WHAT HAPPENED:
+Antonelli passes Hamilton to win Silverstone sprint
+
+DETAILED STORY:
+Mercedes' Kimi Antonelli overtakes Lewis Hamilton to win an action-packed sprint race at the British Grand Prix.
+
+WHY THIS IS VIRAL (AI Analysis):
+A young rising star overtaking a living legend at his home circuit is the kind of narrative that breaks the internet. The generational storyline between Antonelli and Hamilton is visually electric and debate-worthy, driving massive comment engagement. F1's Instagram fanbase is one of the most active in sports, and this result will fuel hot takes, memes, and Reel compilations instantly.
+
+SOCIAL MEDIA DIRECTION:
+Suggested Caption: The student overtook the GOAT. 😤 Kimi Antonelli passes Lewis Hamilton to win the Silverstone Sprint. A new era is HERE. 🏎️🔥
+Hashtags: #Antonelli #LewisHamilton #BritishGP #Silverstone #F1 #Formula1 #F1Sprint
+
+CINEMATIC DESCRIPTION:
+Create a hyper-realistic 9:16 vertical Instagram image capturing the exact moment described in the story above.
+
+Primary Subject: The defining athlete or moment from "Antonelli passes Hamilton to win Silverstone sprint". Focus on the key person/play.
+Background: an F1 car taking a sharp corner at speed, sparks flying, pit lane chaos, checkered flag atmosphere - cinematic lighting, shallow depth of field, dramatic shadows, golden hour or floodlit stadium look.
+Mood: High-emotion, tense, victorious or dramatic depending on the story's tone.
+Photography Style: Sports photojournalism - Canon/Nikon pro sports camera, 70-200mm f/2.8 lens, fast shutter, ISO adapted for lighting.
+Lighting: Dramatic side-lighting or backlighting to create depth. Lens flare optional for epic feel.
+Color Grade: Rich, contrasty, slightly desaturated tones with the team's primary color as an accent. Moody but vibrant.
+
+=== TEXT OVERLAY INSTRUCTIONS ===
+CRITICAL: You MUST render TWO lines of text on the image. This is NOT optional.
+
+**Line 1 - Headline (BIG, bold, one line):**
+Text: "Antonelli passes Hamilton to win Silverstone sprint"
+- Position: centered, roughly 60-65% from top of image
+- Font: Extra bold sans-serif (Impact/Anton/Helvetica Black), pure WHITE (#FFFFFF)
+- Size: approximately 40-52px on a 1080x1920 canvas
+- All caps or title case as appropriate
+- Subtle black drop shadow (2-3px offset, 15-20% opacity) for readability
+
+**Line 2 - Description (smaller, one line):**
+Text: "Mercedes' Kimi Antonelli overtakes Lewis Hamilton to win an action-packed sprint race at the British Grand Prix."
+- Position: directly below the headline (~8-10% of canvas height gap)
+- Font: Regular weight sans-serif, pure WHITE (#FFFFFF)
+- Size: approximately 18-22px on a 1080x1920 canvas
+- Slightly lower opacity (80%) or smaller weight to distinguish from headline
+- Same drop shadow as headline
+
+**Background for text:**
+- Create a dark gradient overlay at the bottom of the image (black, 60-70% opacity)
+- The gradient should fade in from transparent at ~50% height to solid dark at ~65% height
+- The text sits within this dark zone - DO NOT cover the main subject
+
+**Formatting rules:**
+- Headline is ONE LINE ONLY - no wrapping, truncate if needed
+- Description is ONE LINE ONLY - sport context or key detail
+- Text must be FULLY READABLE against the background
+- Professional sports news aesthetic - clean, bold, modern
+
+=== TECHNICAL REQUIREMENTS ===
+- Aspect Ratio: 9:16 vertical (1080 x 1920 pixels) - Instagram Reel / Story format
+- Output as a single high-resolution photographic image (not a collage or graphic design)
+- Realistic photographic style - NOT illustration, NOT 3D render, NOT cartoon
+
+=== OUTPUT INSTRUCTION ===
+Generate ONE 9:16 vertical image. The bottom half must have a dark gradient overlay with:
+Line 1 (large bold white): "Antonelli passes Hamilton to win Silverstone sprint"
+Line 2 (smaller white):    "Mercedes' Kimi Antonelli overtakes Lewis Hamilton to win an action-packed sprint race at the British Grand Prix."
+The photo above should capture the most visually dramatic moment from this story.
